@@ -1,0 +1,5 @@
+UnitPrice = input("UnitPrice:")
+Quantity = input("Quantity:")
+Total = UnitPrice**Quantity
+
+
