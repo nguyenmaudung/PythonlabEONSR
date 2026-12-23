@@ -1,0 +1,5 @@
+UnitPrice = input(float("UnitPrice:"))
+Quantity = input(int("Quantity:"))
+Total = UnitPrice**Quantity
+
+
